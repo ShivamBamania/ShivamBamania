@@ -47,9 +47,9 @@ Today I build **computer-vision and ML systems** for traffic enforcement and sec
 <tr>
 <td width="50%" valign="top">
 
-### <a href="https://github.com/ShivamBamania/DataScience-AI">🗂️ DataScience-AI</a>
+### <a href="https://github.com/ShivamBamania/CIMT_Inflammation_Predictive_Model">🩺 CIMT_Inflammation_Predictive_Model</a>
 
-Predicting **CIMT** (carotid intima-media thickness) in rheumatoid arthritis patients — EDA, feature engineering and **10+ ML models**, from raw records to evaluated results.
+Predicting **CIMT ≥ 1 mm** in rheumatoid arthritis patients from routine markers — full EDA, 8 models compared, **92.86%** test accuracy.
 
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -57,7 +57,7 @@ Predicting **CIMT** (carotid intima-media thickness) in rheumatoid arthritis pat
 
 <br/><br/>
 
-**<a href="https://github.com/ShivamBamania/DataScience-AI">→ Open repository</a>**
+**<a href="https://github.com/ShivamBamania/CIMT_Inflammation_Predictive_Model">→ Open repository</a>**
 
 </td>
 <td width="50%" valign="top">
@@ -143,8 +143,8 @@ Python fundamentals and daily practice — the scratchpad behind the projects.
 </table>
 
 <p align="center">
-<a href="https://github.com/ShivamBamania/DataScience-AI/blob/main/CIMT%20Inflammation%20Prediction%20Model.ipynb"><img src="https://img.shields.io/badge/Notebook-4F46E5?style=for-the-badge&logo=jupyter&logoColor=white" alt="Notebook" /></a>
-<a href="https://github.com/ShivamBamania/DataScience-AI/blob/main/CIMT%20Inflammation%20Predictive%20Model.pptx"><img src="https://img.shields.io/badge/Deck-06B6D4?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Presentation deck" /></a>
+<a href="https://github.com/ShivamBamania/CIMT_Inflammation_Predictive_Model/blob/main/CIMT%20Inflammation%20Prediction%20Model.ipynb"><img src="https://img.shields.io/badge/Notebook-4F46E5?style=for-the-badge&logo=jupyter&logoColor=white" alt="Notebook" /></a>
+<a href="https://github.com/ShivamBamania/CIMT_Inflammation_Predictive_Model/blob/main/CIMT%20Inflammation%20Predictive%20Model.pptx"><img src="https://img.shields.io/badge/Deck-06B6D4?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Presentation deck" /></a>
 </p>
 
 ## 🏆 Achievements
