@@ -184,12 +184,6 @@ Guest speaker — delivered a seminar on **AI & Machine Learning**
 | **Higher Secondary — PCM** | SLS DAV Public School | 2014 |
 | **Secondary School** | SLS DAV Public School | 2012 |
 
-## 📊 GitHub Activity
-
-<p align="center">
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShivamBamania&theme=github_dark" alt="Profile details" />
-</p>
-
 ## 🤝 Connect
 
 <p align="center">
