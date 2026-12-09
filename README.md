@@ -60,6 +60,18 @@ Today I build **computer-vision and ML systems** for traffic enforcement and sec
 - Owned supplier and customer relationships, inventory and marketing.
 - Improved sales efficiency through data-driven planning.
 
+## 🚀 Selected Work
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **ANPR & Vehicle Detection** | Reads number plates from live traffic feeds for enforcement | Python · OpenCV · Deep Learning |
+| **Challan Automation — Maharashtra Police** | End-to-end pipeline that turns a violation into a generated challan | Python · SQL · PyQt |
+| **Drone Detection (CNN + RF)** | Correlates visual CNN detections with RF fingerprints from raw I/Q samples | CNN · HackRF · DSP |
+| **XDR / DLP Data Layer** | Rebuilt SQL schema and search paths for faster security telemetry queries | SQL · Database tuning |
+| **Certificate Generator** | Desktop EXE that produces certificates from custom templates | Python · PyQt |
+
+<p><i>Client, police and defence code is private — happy to walk through the architecture and results.</i></p>
+
 ## 🛠️ Technical Toolbox
 
 <div align="center">
@@ -81,7 +93,7 @@ Today I build **computer-vision and ML systems** for traffic enforcement and sec
 
 </div>
 
-## 📌 Featured Project
+## 📌 Featured Repository
 
 ### 🩺 CIMT Inflammation Prediction Model
 
@@ -137,11 +149,15 @@ Guest speaker — delivered a seminar on **AI & Machine Learning**
 | **Higher Secondary — PCM** | SLS DAV Public School | 2014 |
 | **Secondary School** | SLS DAV Public School | 2012 |
 
-## 📊 GitHub at a Glance
+## 📊 GitHub Activity
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShivamBamania&show_icons=true&hide_border=true&bg_color=0F172A&title_color=22D3EE&icon_color=4F46E5&text_color=E2E8F0&include_all_commits=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamBamania&layout=compact&hide_border=true&bg_color=0F172A&title_color=22D3EE&text_color=E2E8F0&langs_count=6" alt="Top languages" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShivamBamania&theme=github_dark" alt="Profile details" />
+</p>
+
+<p align="center">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShivamBamania&theme=github_dark" alt="Stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShivamBamania&theme=github_dark" alt="Repos per language" />
 </p>
 
 ## 🤝 Connect
@@ -149,8 +165,9 @@ Guest speaker — delivered a seminar on **AI & Machine Learning**
 <p align="center">
 <a href="mailto:iamshivambamania@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/ShivamBamania"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/shivambamania/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
+
+<!-- TODO: add your LinkedIn / X / portfolio links here -->
 
 <p align="center"><i>“Anyone can look at data. The skill is in asking it the right question.”</i></p>
 
