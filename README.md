@@ -49,7 +49,7 @@ Today I build **computer-vision and ML systems** for traffic enforcement and sec
 
 ### <a href="https://github.com/ShivamBamania/CIMT_Inflammation_Predictive_Model">🩺 CIMT_Inflammation_Predictive_Model</a>
 
-Predicting **CIMT ≥ 1 mm** in rheumatoid arthritis patients from routine markers — full EDA, 8 models compared, **92.86%** test accuracy.
+Predicting **CIMT ≥ 1 mm** in rheumatoid arthritis patients from routine markers — a **₹4,500** scan decided by a **₹10** workup. Full EDA, 8 models, **92.86%** test accuracy.
 
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
