@@ -41,6 +41,41 @@ Today I build **computer-vision and ML systems** for traffic enforcement and sec
 </tr>
 </table>
 
+## 📦 Repositories
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/ShivamBamania/DataScience-AI">🗂️ DataScience-AI</a>
+
+Predicting **CIMT** (carotid intima-media thickness) in rheumatoid arthritis patients — EDA, feature engineering and **10+ ML models**, from raw records to evaluated results.
+
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+
+<br/><br/>
+
+**<a href="https://github.com/ShivamBamania/DataScience-AI">→ Open repository</a>**
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://github.com/ShivamBamania/Python_practice">🐍 Python_practice</a>
+
+Python fundamentals and daily practice — the scratchpad behind the projects.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+
+<br/><br/>
+
+**<a href="https://github.com/ShivamBamania/Python_practice">→ Open repository</a>**
+
+</td>
+</tr>
+</table>
+
 ## 💼 Experience
 
 **Data Scientist** · Craw Security — *Oct 2024 → Present*
@@ -155,11 +190,6 @@ Guest speaker — delivered a seminar on **AI & Machine Learning**
 <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShivamBamania&theme=github_dark" alt="Profile details" />
 </p>
 
-<p align="center">
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShivamBamania&theme=github_dark" alt="Stats" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShivamBamania&theme=github_dark" alt="Repos per language" />
-</p>
-
 ## 🤝 Connect
 
 <p align="center">
@@ -167,7 +197,7 @@ Guest speaker — delivered a seminar on **AI & Machine Learning**
 <a href="https://github.com/ShivamBamania"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<!-- TODO: add your LinkedIn / X / portfolio links here -->
+<!-- TODO: add LinkedIn / X / portfolio links here -->
 
 <p align="center"><i>“Anyone can look at data. The skill is in asking it the right question.”</i></p>
 
